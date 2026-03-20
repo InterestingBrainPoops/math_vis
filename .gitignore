@@ -1,0 +1,8 @@
+output/
+data/
+*.html
+*.npy
+.venv
+uv.lock
+config.toml
+__pycache__

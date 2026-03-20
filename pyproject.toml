@@ -1,0 +1,17 @@
+[project]
+name = "math-vis"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "tqdm",
+    "umap-learn",
+    "pacmap",
+    "hdbscan",
+    "vispy",
+    "PyQt6",
+    "imageio",
+    "matplotlib",
+    "plotly",
+]
